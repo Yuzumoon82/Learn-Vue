@@ -1,1 +1,0 @@
-import{i as e,n as t,o as n,u as r}from"./index-BNNWjQVJ.js";var i={},a={class:`about`};function o(t,i){return r(),n(`div`,a,[...i[0]||=[e(`h1`,null,`This is an about page`,-1)]])}var s=t(i,[[`render`,o]]);export{s as default};
