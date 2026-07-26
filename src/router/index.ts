@@ -3,9 +3,10 @@ import HomeView from '../views/HomeView.vue'
 import Date720View from '../views/Date720View.vue'
 import UserDetail from '../views/UserDetail.vue'
 import RouterDemo from '@/views/RouterDemo.vue'
-
+// 创建路由器
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
+  // 配置路由规则
   routes: [
     {
       path: '/home',
@@ -43,6 +44,12 @@ const router = createRouter({
         },
       ],
     },
+    //  Pinia 状态管理学习 Demo 页面
+    {
+      path: '/pinia-demo',
+      name: 'pinia-demo',
+      component: () => import('../views/PiniaDemo.vue'),
+    },
     //  路由学习汇总 Demo 页面
     {
       path: '/router-demo',
@@ -51,5 +58,5 @@ const router = createRouter({
     },
   ],
 })
-
+// 把造好的路由实例公开出去，谁需要谁来拿
 export default router
