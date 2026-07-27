@@ -3,6 +3,7 @@ import HomeView from '../views/HomeView.vue'
 import Date720View from '../views/Date720View.vue'
 import UserDetail from '../views/UserDetail.vue'
 import RouterDemo from '@/views/RouterDemo.vue'
+import ElementPlusDemo from '@/views/ElementPlusDemo.vue'
 // 创建路由器
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -49,6 +50,12 @@ const router = createRouter({
       path: '/pinia-demo',
       name: 'pinia-demo',
       component: () => import('../views/PiniaDemo.vue'),
+    },
+    //  Element Plus 组件库学习 Demo 页面
+    {
+      path: '/element-plus-demo',
+      name: 'element-plus-demo',
+      component: ElementPlusDemo,
     },
     //  路由学习汇总 Demo 页面
     {

@@ -20,6 +20,7 @@
       <router-link to="/user-list">📋 嵌套路由 Demo</router-link>
       <router-link to="/router-demo">🎓 路由学习页（重点看这个！）</router-link>
       <router-link to="/pinia-demo">🍍 Pinia 状态管理 Demo</router-link>
+      <router-link to="/element-plus-demo">🎨 Element Plus 组件库 Demo</router-link>
     </nav>
 
     <router-view />
