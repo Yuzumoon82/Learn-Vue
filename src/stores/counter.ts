@@ -37,3 +37,4 @@ export const useCounterStore = defineStore('counter', {
     // 方法()：类型/void -> 方法的返回值类型/方法无返回值
   },
 })
+
